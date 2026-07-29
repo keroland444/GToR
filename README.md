@@ -17,7 +17,7 @@ pip install numpy matplotlib scipy
 ```
 И запустите программу
 ```bash
-python .py
+python GToR.py
 ```
 
 ## Пример Вывод
